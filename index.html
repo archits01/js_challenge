@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Preview Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <div class="card-image">
+            <img src="./images/image-product-desktop.jpg" alt="Gabrielle Essence Eau De Parfum">
+        </div>
+        <div class="card-content">
+            <p class="category">PERFUME</p>
+            <h1 class="product-title">Gabrielle Essence Eau De Parfum</h1>
+            <p class="product-description">A floral, solar and voluptuous interpretation composed by Olivier Polge, Perfumer-Creator for the House of CHANEL.</p>
+            <div class="price-section">
+                <span class="current-price">$149.99</span>
+                <span class="original-price">$169.99</span>
+            </div>
+            <div class="quantity-section">
+                <label for="qty">Quantity:</label>
+                <input type="number" id="qty" value="1" min="1" />
+                <p id="total"></p>
+            </div>
+            <button class="add-to-cart">
+                <img src="./images/icon-cart.svg" alt="Cart icon">
+                Add to Cart
+            </button>
+            <div class="discount-section">
+                <input id="discount" type="number" placeholder="Enter discount %" />
+                <button id="apply-discount">Apply Discount</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
